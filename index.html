@@ -239,14 +239,16 @@
             <button
               onclick="showProjects('personal')"
               id="personalTab"
-              class="px-6 py-3 rounded-full transition-all bg-gradient-to-r from-cyan-500 to-purple-500 text-white"
+              class="px-6 py-3 rounded-full transition-all text-gray-400 hover:text-white"
+
             >
               Personal
             </button>
             <button
               onclick="showProjects('laboral')"
               id="laboralTab"
-              class="px-6 py-3 rounded-full transition-all text-gray-400 hover:text-white"
+              class="px-6 py-3 rounded-full transition-all bg-gradient-to-r from-cyan-500 to-purple-500 text-white"
+
             >
               Laboral
             </button>
@@ -261,7 +263,7 @@
         </div>
 
         <!-- Personal Projects -->
-        <div id="personalProjects" class="projects-container">
+        <div id="personalProjects" class="projects-container hidden">
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
             <!-- Project Card Template -->
             <div
@@ -437,7 +439,7 @@
         </div>
 
         <!-- Laboral Projects -->
-        <div id="laboralProjects" class="projects-container hidden">
+        <div id="laboralProjects" class="projects-container ">
           <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
             <!-- Project Card Template -->
             <div
