@@ -1,0 +1,1671 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Mi Portafolio - UX/UI Designer</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css"
+    />
+    <script>
+      tailwind.config = {
+        theme: {
+          extend: {
+            animation: {
+              "fade-in": "fadeIn 0.6s ease-in-out",
+              "slide-up": "slideUp 0.8s ease-out",
+              float: "float 3s ease-in-out infinite",
+            },
+            keyframes: {
+              fadeIn: {
+                "0%": { opacity: "0", transform: "translateY(20px)" },
+                "100%": { opacity: "1", transform: "translateY(0)" },
+              },
+              slideUp: {
+                "0%": { opacity: "0", transform: "translateY(50px)" },
+                "100%": { opacity: "1", transform: "translateY(0)" },
+              },
+              float: {
+                "0%, 100%": { transform: "translateY(0px)" },
+                "50%": { transform: "translateY(-10px)" },
+              },
+            },
+          },
+        },
+      };
+    </script>
+  </head>
+  <body
+    class="bg-gradient-to-br from-slate-900 via-purple-900 to-slate-900 min-h-screen text-white"
+  >
+    <!-- Navigation -->
+    <nav
+      class="fixed top-0 w-full bg-black/20 backdrop-blur-md border-b border-white/10 z-50"
+    >
+      <div class="container mx-auto px-6 py-4">
+        <div class="flex justify-between items-center">
+          <h1
+            class="text-2xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent"
+          >
+            Nils Erickson Giles Naupay
+          </h1>
+          <div class="hidden md:flex space-x-8">
+            <a href="#inicio" class="hover:text-cyan-400 transition-colors"
+              >Inicio</a
+            >
+            <a href="#sobre-mi" class="hover:text-cyan-400 transition-colors"
+              >Sobre mí</a
+            >
+            <a href="#proyectos" class="hover:text-cyan-400 transition-colors"
+              >Proyectos</a
+            >
+            <a href="#contacto" class="hover:text-cyan-400 transition-colors"
+              >Contacto</a
+            >
+          </div>
+          <button id="menuBtn" class="md:hidden text-2xl">
+            <i class="fas fa-bars"></i>
+          </button>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Mobile Menu -->
+    <div
+      id="mobileMenu"
+      class="fixed inset-0 bg-black/90 backdrop-blur-md z-40 hidden"
+    >
+      <div
+        class="flex flex-col justify-center items-center h-full space-y-8 text-2xl"
+      >
+        <a
+          href="#inicio"
+          class="hover:text-cyan-400 transition-colors"
+          onclick="closeMobileMenu()"
+          >Inicio</a
+        >
+        <a
+          href="#sobre-mi"
+          class="hover:text-cyan-400 transition-colors"
+          onclick="closeMobileMenu()"
+          >Sobre mí</a
+        >
+        <a
+          href="#proyectos"
+          class="hover:text-cyan-400 transition-colors"
+          onclick="closeMobileMenu()"
+          >Proyectos</a
+        >
+        <a
+          href="#contacto"
+          class="hover:text-cyan-400 transition-colors"
+          onclick="closeMobileMenu()"
+          >Contacto</a
+        >
+      </div>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="inicio" class="pt-32 pb-20 px-6">
+      <div class="container mx-auto text-center">
+        <div class="animate-fade-in">
+          <h1
+            class="text-5xl md:text-7xl font-bold mb-6 bg-gradient-to-r from-cyan-400 via-purple-400 to-pink-400 bg-clip-text text-transparent pb-4"
+          >
+            UX/UI Designer
+          </h1>
+          <p class="text-xl md:text-2xl mb-8 text-gray-300 max-w-3xl mx-auto">
+            Creando experiencias digitales excepcionales que combinan
+            funcionalidad, estética y usabilidad
+          </p>
+          <div class="flex flex-col sm:flex-row justify-center gap-4 mb-12">
+            <a
+              href="#proyectos"
+              class="bg-gradient-to-r from-cyan-500 to-purple-500 px-8 py-4 rounded-full text-lg font-semibold hover:scale-105 transition-transform"
+            >
+              Ver mis proyectos
+            </a>
+            <a
+              href="#contacto"
+              class="border-2 border-cyan-400 px-8 py-4 rounded-full text-lg font-semibold hover:bg-cyan-400/10 transition-colors"
+            >
+              Contactar
+            </a>
+          </div>
+        </div>
+
+        <!-- Floating Elements -->
+        <div class="animate-float">
+          <i
+            class="fas fa-palette text-6xl text-cyan-400/20 absolute top-1/4 left-10 hidden lg:block"
+          ></i>
+          <i
+            class="fas fa-mobile-alt text-5xl text-purple-400/20 absolute top-1/3 right-20 hidden lg:block"
+          ></i>
+          <i
+            class="fas fa-desktop text-4xl text-pink-400/20 absolute bottom-1/4 left-1/4 hidden lg:block"
+          ></i>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre-mi" class="py-20 px-6 bg-black/20">
+      <div class="container mx-auto">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <div class="animate-slide-up">
+            <h2
+              class="text-4xl font-bold mb-6 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent"
+            >
+              Sobre mí
+            </h2>
+            <p class="text-lg text-gray-300 mb-6 leading-relaxed">
+              Soy un diseñador UX/UI apasionado por crear experiencias digitales
+              que realmente importen. Me especializo en investigación de
+              usuarios, arquitectura de información, prototipado y diseño de
+              interfaces que no solo se ven increíbles, sino que funcionan de
+              manera intuitiva.
+            </p>
+            <div class="grid grid-cols-2 gap-6 mb-6">
+              <!-- <div class="text-center">
+                <div class="text-3xl font-bold text-cyan-400 mb-2">4+</div>
+                <div class="text-gray-400">Proyectos</div>
+              </div> -->
+              <!-- <div class="text-center">
+                <div class="text-3xl font-bold text-purple-400 mb-2">3+</div>
+                <div class="text-gray-400">Años exp.</div>
+              </div> -->
+            </div>
+          </div>
+          <div class="grid grid-cols-2 gap-4">
+            <div
+              class="bg-gradient-to-r from-cyan-500/10 to-purple-500/10 p-6 rounded-xl border border-white/10"
+            >
+              <i class="fas fa-search text-3xl text-cyan-400 mb-4"></i>
+              <h3 class="text-lg font-semibold mb-2">Research UX</h3>
+              <p class="text-gray-400 text-sm">
+                Análisis profundo del usuario y mercado
+              </p>
+            </div>
+            <div
+              class="bg-gradient-to-r from-purple-500/10 to-pink-500/10 p-6 rounded-xl border border-white/10"
+            >
+              <i class="fas fa-sitemap text-3xl text-purple-400 mb-4"></i>
+              <h3 class="text-lg font-semibold mb-2">Arquitectura</h3>
+              <p class="text-gray-400 text-sm">Sitemaps y flujos de usuario</p>
+            </div>
+            <div
+              class="bg-gradient-to-r from-pink-500/10 to-cyan-500/10 p-6 rounded-xl border border-white/10"
+            >
+              <i class="fas fa-pencil-ruler text-3xl text-pink-400 mb-4"></i>
+              <h3 class="text-lg font-semibold mb-2">Prototipado</h3>
+              <p class="text-gray-400 text-sm">
+                Wireframes y prototipos interactivos
+              </p>
+            </div>
+            <div
+              class="bg-gradient-to-r from-cyan-500/10 to-purple-500/10 p-6 rounded-xl border border-white/10"
+            >
+              <i class="fas fa-palette text-3xl text-cyan-400 mb-4"></i>
+              <h3 class="text-lg font-semibold mb-2">UI Design</h3>
+              <p class="text-gray-400 text-sm">
+                Interfaces visuales atractivas
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="proyectos" class="py-20 px-6">
+      <div class="container mx-auto">
+        <div class="text-center mb-16">
+          <h2
+            class="text-4xl font-bold mb-6 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent pb-2"
+          >
+            Mis Proyectos
+          </h2>
+          <p class="text-xl text-gray-300 max-w-2xl mx-auto">
+            Explora una selección de mis trabajos más destacados en diseño UX/UI
+          </p>
+        </div>
+
+        <!-- Project Tabs -->
+        <div class="flex justify-center mb-12">
+          <div class="bg-black/30 rounded-full p-2 border border-white/10">
+            <button
+              onclick="showProjects('personal')"
+              id="personalTab"
+              class="px-6 py-3 rounded-full transition-all bg-gradient-to-r from-cyan-500 to-purple-500 text-white"
+            >
+              Personal
+            </button>
+            <button
+              onclick="showProjects('laboral')"
+              id="laboralTab"
+              class="px-6 py-3 rounded-full transition-all text-gray-400 hover:text-white"
+            >
+              Laboral
+            </button>
+            <button
+              onclick="showProjects('freelance')"
+              id="freelanceTab"
+              class="px-6 py-3 rounded-full transition-all text-gray-400 hover:text-white"
+            >
+              Freelance
+            </button>
+          </div>
+        </div>
+
+        <!-- Personal Projects -->
+        <div id="personalProjects" class="projects-container">
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            <!-- Project Card Template -->
+            <div
+              class="project-card bg-gradient-to-br from-black/40 to-black/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="aspect-video bg-gradient-to-br from-cyan-500/20 to-purple-500/20 relative overflow-hidden"
+              >
+                <img
+                  src="imgs/personal_1.png"
+                  alt="CarCare App"
+                  class="w-full h-full object-contain opacity-80"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                ></div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">CarCare App</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Android • Firebase • UX/UI • Gestión de vehículos
+                </p>
+                <p class="text-gray-300 mb-6 text-sm">
+                  App móvil para registrar autos y llevar el control de
+                  mantenimientos, con autenticación y almacenamiento seguro en
+                  la nube.
+                </p>
+                <div class="flex justify-between items-center">
+                  <div class="flex space-x-3">
+                    <a
+                      href="https://www.figma.com/design/q1kB3WMWeVOvL94GPb3ywo/Prototype-Mobile?node-id=0-1&t=gYlFEbkfebarXgZH-1"
+                      class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                      title="Ver proyecto"
+                      target="_blank"
+                    >
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a
+                      href="https://github.com/NilsGiN/CarCare_AppMobile"
+                      class="text-purple-400 hover:text-purple-300 transition-colors"
+                      title="GitHub"
+                      target="_blank"
+
+                    >
+                      <i class="fab fa-github"></i>
+                    </a>
+                    <a
+                      href="https://www.figma.com/design/q1kB3WMWeVOvL94GPb3ywo/Prototype-Mobile?node-id=0-1&t=gYlFEbkfebarXgZH-1"
+                      class="text-pink-400 hover:text-pink-300 transition-colors"
+                      title="Figma"
+                      target="_blank"
+
+                    >
+                      <i class="fab fa-figma"></i>
+                    </a>
+                  </div>
+                  <button
+                    onclick="openModal('modal1_personal')"
+                    class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold"
+                  >
+                    Ver detalles →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <!-- <div
+              class="project-card bg-gradient-to-br from-black/40 to-black/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="aspect-video bg-gradient-to-br from-purple-500/20 to-pink-500/20 relative overflow-hidden"
+              >
+                <img
+                  src="https://via.placeholder.com/400x300/2d1b69/ffffff?text=Dashboard+SaaS"
+                  alt="Dashboard SaaS"
+                  class="w-full h-full object-cover opacity-80"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                ></div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Dashboard SaaS</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  React • Tailwind • Data Viz
+                </p>
+                <p class="text-gray-300 mb-6 text-sm">
+                  Dashboard analítico para plataforma SaaS. Incluye
+                  visualización de datos, diseño responsivo y arquitectura de
+                  información optimizada.
+                </p>
+                <div class="flex justify-between items-center">
+                  <div class="flex space-x-3">
+                    <a
+                      href="#"
+                      class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                      title="Ver proyecto"
+                    >
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a
+                      href="#"
+                      class="text-purple-400 hover:text-purple-300 transition-colors"
+                      title="GitHub"
+                    >
+                      <i class="fab fa-github"></i>
+                    </a>
+                  </div>
+                  <button
+                    onclick="openModal('modal2_personal')"
+                    class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold"
+                  >
+                    Ver detalles →
+                  </button>
+                </div>
+              </div>
+            </div> -->
+
+            <!-- Project 3 -->
+            <!-- <div
+              class="project-card bg-gradient-to-br from-black/40 to-black/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="aspect-video bg-gradient-to-br from-pink-500/20 to-cyan-500/20 relative overflow-hidden"
+              >
+                <img
+                  src="https://via.placeholder.com/400x300/ff6b9d/ffffff?text=Health+App"
+                  alt="Health App"
+                  class="w-full h-full object-cover opacity-80"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                ></div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Health Tracker</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Flutter • UI/UX • Health Tech
+                </p>
+                <p class="text-gray-300 mb-6 text-sm">
+                  Aplicación de seguimiento de salud con interfaz intuitiva.
+                  Incluye user journey maps, wireframes y prototipo funcional
+                  con animaciones.
+                </p>
+                <div class="flex justify-between items-center">
+                  <div class="flex space-x-3">
+                    <a
+                      href="#"
+                      class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                      title="Ver proyecto"
+                    >
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a
+                      href="#"
+                      class="text-purple-400 hover:text-purple-300 transition-colors"
+                      title="Behance"
+                    >
+                      <i class="fab fa-behance"></i>
+                    </a>
+                  </div>
+                  <button
+                    onclick="openModal('modal3')"
+                    class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold"
+                  >
+                    Ver detalles →
+                  </button>
+                </div>
+              </div> -->
+            <!-- </div> -->
+          </div>
+        </div>
+
+        <!-- Laboral Projects -->
+        <div id="laboralProjects" class="projects-container hidden">
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            <!-- Project Card Template -->
+            <div
+              class="project-card bg-gradient-to-br from-black/40 to-black/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="aspect-video bg-gradient-to-br from-cyan-500/20 to-purple-500/20 relative overflow-hidden"
+              >
+                <img
+                src="imgs/tuchamba.jpeg"
+                  alt="TUCHAMBA App"
+                  class="w-full h-full object-cover opacity-80"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                ></div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">TUCHAMBA App</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Figma • UX/UI • Prototyping • Design System
+                </p>
+                <p class="text-gray-300 mb-6 text-sm">
+                  Aplicación web para gestión de procesos de selección, con una
+                  experiencia clara y profesional para empresas, reclutadores y
+                  candidatos.
+                </p>
+                <div class="flex justify-between items-center">
+                  <div class="flex space-x-3">
+                    <a
+                      href="https://www.figma.com/design/sp6WgJUJNB4DS4BdhOrsNY/RedilDigital---Small-Demo?t=HqxNFtHNiEdfojh4-1"
+                      class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                      title="Ver proyecto"
+                    >
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a
+                      href="https://www.figma.com/design/sp6WgJUJNB4DS4BdhOrsNY/RedilDigital---Small-Demo?t=HqxNFtHNiEdfojh4-1"
+                      class="text-pink-400 hover:text-pink-300 transition-colors"
+                      title="Figma"
+                    >
+                      <i class="fab fa-figma"></i>
+                    </a>
+                  </div>
+                  <button
+                    onclick="openModal('modal1_laboral')"
+                    class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold"
+                  >
+                    Ver detalles →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div
+              class="project-card bg-gradient-to-br from-black/40 to-black/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="aspect-video bg-gradient-to-br from-purple-500/20 to-pink-500/20 relative overflow-hidden"
+              >
+                <img
+                  src="imgs/redildigital.jpeg"
+                  alt="Redil Digital"
+                  class="w-full h-full object-cover opacity-80"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                ></div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">RedilDigital</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Figma • Prototyping • Design System • User Flow
+                </p>
+                <p class="text-gray-300 mb-6 text-sm">
+                  Plataforma de gestión para iglesias diseñada en Figma, con
+                  prototipo interactivo, flujos de usuario y sistema de diseño
+                  que integra diferentes módulos.
+                </p>
+
+                <div class="flex justify-between items-center">
+                  <div class="flex space-x-3">
+                    <a
+                      href="https://www.figma.com/design/sp6WgJUJNB4DS4BdhOrsNY/RedilDigital---Small-Demo?node-id=0-1&t=HqxNFtHNiEdfojh4-1"
+                      class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                      title="Ver proyecto"
+                    >
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a
+                      href="https://www.figma.com/design/sp6WgJUJNB4DS4BdhOrsNY/RedilDigital---Small-Demo?node-id=0-1&t=HqxNFtHNiEdfojh4-1"
+                      class="text-purple-400 hover:text-purple-300 transition-colors"
+                      title="GitHub"
+                    >
+                      <i class="fab fa-figma"></i>
+                    </a>
+                  </div>
+                  <button
+                    onclick="openModal('modal2_laboral')"
+                    class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold"
+                  >
+                    Ver detalles →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <!-- <div
+              class="project-card bg-gradient-to-br from-black/40 to-black/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="aspect-video bg-gradient-to-br from-pink-500/20 to-cyan-500/20 relative overflow-hidden"
+              >
+                <img
+                  src="https://via.placeholder.com/400x300/ff6b9d/ffffff?text=Health+App"
+                  alt="Health App"
+                  class="w-full h-full object-cover opacity-80"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                ></div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Health Tracker</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Flutter • UI/UX • Health Tech
+                </p>
+                <p class="text-gray-300 mb-6 text-sm">
+                  Aplicación de seguimiento de salud con interfaz intuitiva.
+                  Incluye user journey maps, wireframes y prototipo funcional
+                  con animaciones.
+                </p>
+                <div class="flex justify-between items-center">
+                  <div class="flex space-x-3">
+                    <a
+                      href="#"
+                      class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                      title="Ver proyecto"
+                    >
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a
+                      href="#"
+                      class="text-purple-400 hover:text-purple-300 transition-colors"
+                      title="Behance"
+                    >
+                      <i class="fab fa-behance"></i>
+                    </a>
+                  </div>
+                  <button
+                    onclick="openModal('modal3')"
+                    class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold"
+                  >
+                    Ver detalles →
+                  </button>
+                </div>
+              </div>
+            </div> -->
+          </div>
+        </div>
+
+        <!-- Freelance Projects -->
+        <div id="freelanceProjects" class="projects-container hidden">
+          <div class="grid md:grid-cols-2 lg:grid-cols-3 gap-8 mb-12">
+            <!-- Project Card Template -->
+            <div
+              class="project-card bg-gradient-to-br from-black/40 to-black/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="aspect-video bg-gradient-to-br from-cyan-500/20 to-purple-500/20 relative overflow-hidden"
+              >
+                <img
+                  src="imgs/forex.jpeg"
+                  alt="Forex"
+                  class="w-full h-full object-cover opacity-80"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                ></div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Forex</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  UX/UI • Sitemap • Auditoría SEO
+                </p>
+                <p class="text-gray-300 mb-6 text-sm">
+                  Creación de sitemap en español y documentación de titles, meta
+                  descriptions y headings de todas las páginas y módulos para su
+                  revisión estratégica.
+                </p>
+                <div class="flex justify-between items-center">
+                  <div class="flex space-x-3">
+                    <a
+                      href="https://www.figma.com/board/tIoil5mQXdCM6Nh90g5jlt/Sitemap-Forex-es?t=gYlFEbkfebarXgZH-1"
+                      class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                      title="Ver proyecto"
+                      target="_blank"
+                    >
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    
+                    <a
+                      href="https://www.figma.com/board/tIoil5mQXdCM6Nh90g5jlt/Sitemap-Forex-es?t=gYlFEbkfebarXgZH-1"
+                      class="text-pink-400 hover:text-pink-300 transition-colors"
+                      title="Figma"
+                      target="_blank"
+
+                    >
+                      <i class="fab fa-figma"></i>
+                    </a>
+                  </div>
+                  <button
+                    onclick="openModal('modal1_freelance')"
+                    class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold"
+                  >
+                    Ver detalles →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 2 -->
+            <div
+              class="project-card bg-gradient-to-br from-black/40 to-black/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="aspect-video bg-gradient-to-br from-purple-500/20 to-pink-500/20 relative overflow-hidden"
+              >
+                <img
+                  src="imgs/cvredi.jpeg"
+                  alt="CV Redi"
+                  class="w-full h-full object-cover opacity-80"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                ></div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">CVRedi</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  UX/UI • Flujos & Navegación • Auditoría de diseño
+                </p>
+                <p class="text-gray-300 mb-6 text-sm">
+                  Revisión de diseño, flujos y estructura de navegación en sitio
+                  web y app, con sitemaps detallados y análisis de experiencia
+                  responsive.
+                </p>
+                <div class="flex justify-between items-center">
+                  <div class="flex space-x-3">
+                    <a
+                      href="https://www.figma.com/board/q4AptXQ0IoCxBmylpXqOV0/Sitemap-CVREDI?t=gYlFEbkfebarXgZH-6"
+                      class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                      title="Ver proyecto"
+                    >
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a
+                    href="https://www.figma.com/board/q4AptXQ0IoCxBmylpXqOV0/Sitemap-CVREDI?t=gYlFEbkfebarXgZH-6"
+                    class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                    title="Ver proyecto"
+                  >
+                  <i class="fab fa-figma"></i>
+                  </a>
+                  </div>
+                  <button
+                    onclick="openModal('modal2_freelance')"
+                    class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold"
+                  >
+                    Ver detalles →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 3 -->
+            <div
+              class="project-card bg-gradient-to-br from-black/40 to-black/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="aspect-video bg-gradient-to-br from-purple-500/20 to-pink-500/20 relative overflow-hidden"
+              >
+                <img
+                src="imgs/practical-prompting.jpeg"
+
+                  alt="Practical Prompting"
+                  class="w-full h-full object-cover opacity-80"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                ></div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Practical Prompting</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Figma • UX/UI • Flujo de servicios • Arquitectura
+                </p>
+                <p class="text-gray-300 mb-6 text-sm">
+                  Rediseño del flujo de servicios para clarificar niveles de
+                  acompañamiento y mejorar la conversión en el sistema de
+                  estructura para creadores y coaches.
+                </p>
+                <div class="flex justify-between items-center">
+                  <div class="flex space-x-3">
+                    <a
+                      href="https://www.figma.com/board/lsxPUshIcelkY8XRFjrnLZ/Practical-Prompting-SiteMap?node-id=0-1&t=hUlJQze1y9S4hJAd-1"
+                      class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                      title="Ver proyecto"
+                    >
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    <a
+                      href="https://www.figma.com/board/lsxPUshIcelkY8XRFjrnLZ/Practical-Prompting-SiteMap?node-id=0-1&t=hUlJQze1y9S4hJAd-1"
+                      class="text-purple-400 hover:text-purple-300 transition-colors"
+                      title="GitHub"
+                    >
+                      <i class="fab fa-figma"></i>
+                    </a>
+                  </div>
+                  <button
+                    onclick="openModal('modal3_freelance')"
+                    class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold"
+                  >
+                    Ver detalles →
+                  </button>
+                </div>
+              </div>
+            </div>
+
+            <!-- Project 4 -->
+            <div
+              class="project-card bg-gradient-to-br from-black/40 to-black/20 backdrop-blur-sm rounded-2xl overflow-hidden border border-white/10 hover:border-cyan-400/50 transition-all duration-300 hover:scale-105"
+            >
+              <div
+                class="aspect-video bg-gradient-to-br from-cyan-500/20 to-purple-500/20 relative overflow-hidden"
+              >
+                <img
+                src="imgs/tracelogix.jpeg"
+                  alt="Tracelogix"
+                  class="w-full h-full object-cover opacity-80"
+                />
+                <div
+                  class="absolute inset-0 bg-gradient-to-t from-black/60 to-transparent"
+                ></div>
+              </div>
+              <div class="p-6">
+                <h3 class="text-xl font-bold mb-2">Tracelogix</h3>
+                <p class="text-gray-400 text-sm mb-4">
+                  Figma • UX Research • IA & Sitemaps
+                </p>
+                <p class="text-gray-300 mb-6 text-sm">
+                  Reestructuración del sitemap de la aplicación web para
+                  optimizar la navegación y mejorar la experiencia de usuario.
+                </p>
+                <div class="flex justify-between items-center">
+                  <div class="flex space-x-3">
+                    <a
+                      href="https://www.figma.com/board/PWmTpGKeqbaCcbuRZjnjok/Tracelogix-Site-Map?t=gYlFEbkfebarXgZH-1"
+                      class="text-cyan-400 hover:text-cyan-300 transition-colors"
+                      title="Ver proyecto"
+                      target="_blank"
+                    >
+                      <i class="fas fa-external-link-alt"></i>
+                    </a>
+                    
+                    <a
+                      href="https://www.figma.com/board/PWmTpGKeqbaCcbuRZjnjok/Tracelogix-Site-Map?t=gYlFEbkfebarXgZH-1"
+                      class="text-pink-400 hover:text-pink-300 transition-colors"
+                      title="Figma"
+                      target="_blank"
+
+                    >
+                      <i class="fab fa-figma"></i>
+                    </a>
+                  </div>
+                  <button
+                    onclick="openModal('modal4_freelance')"
+                    class="text-cyan-400 hover:text-cyan-300 text-sm font-semibold"
+                  >
+                    Ver detalles →
+                  </button>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contacto" class="py-20 px-6 bg-black/20">
+      <div class="container mx-auto text-center">
+        <h2
+          class="text-4xl font-bold mb-6 bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent pb-2"
+        >
+          ¿Trabajamos juntos?
+        </h2>
+        <p class="text-xl text-gray-300 mb-12 max-w-2xl mx-auto">
+          Estoy buscando nuevas oportunidades para crear experiencias digitales
+          increíbles. ¡Hablemos sobre tu próximo proyecto!
+        </p>
+        <div class="flex flex-wrap justify-center gap-6 mb-12">
+          <a
+            href="mailto:nilsgiles200200@gmail.com"
+            class="bg-gradient-to-r from-cyan-500 to-purple-500 px-8 py-4 rounded-full text-lg font-semibold hover:scale-105 transition-transform flex items-center gap-3"
+          >
+            <i class="fas fa-envelope"></i>
+            Email
+          </a>
+          <a
+            href="https://www.linkedin.com/in/nils-giles-naupay/"
+            class="border-2 border-cyan-400 px-8 py-4 rounded-full text-lg font-semibold hover:bg-cyan-400/10 transition-colors flex items-center gap-3"
+          >
+            <i class="fab fa-linkedin"></i>
+            LinkedIn
+          </a>          
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="py-8 px-6 border-t border-white/10">
+      <div class="container mx-auto text-center">
+        <p class="text-gray-400">
+          © 2025 Nils Giles. Diseñado y desarrollado con ❤️
+        </p>
+      </div>
+    </footer>
+
+    <!-- Modals -->
+    <div
+      id="modal1_personal"
+      class="modal fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4"
+    >
+      <div
+        class="bg-gradient-to-br from-gray-900 to-black rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto border border-white/20"
+      >
+        <div class="p-8">
+          <div class="flex justify-between items-start mb-6">
+            <h3
+              class="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent"
+            >
+              CarCare App
+            </h3>
+            <button
+              onclick="closeModal('modal1_personal')"
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <div class="grid md:grid-cols-1 gap-8 mb-8">
+            <div>
+              <img
+                src="https://via.placeholder.com/500x400/1a1a2e/ffffff?text=App+Mockup"
+                alt="CarCareApp Mockup"
+                class="w-full rounded-xl"
+              />
+            </div>
+            <div>
+              <h4 class="text-xl font-semibold mb-4 text-cyan-400">
+                Descripción del Proyecto
+              </h4>
+              <p class="text-gray-300 mb-6">
+                CarCare es una aplicación móvil desarrollada en Android Studio
+                con Java, diseñada para la gestión integral de vehículos y sus
+                mantenimientos. Permite a los usuarios registrar múltiples
+                autos, llevar un historial detallado de servicios realizados,
+                programar notificaciones de próximos mantenimientos y acceder a
+                la información desde cualquier dispositivo. Utiliza Firebase
+                Authentication para la gestión segura de usuarios y Cloud
+                Firestore para el almacenamiento en tiempo real, garantizando
+                sincronización confiable y acceso a los datos. Su diseño en
+                UX/UI prioriza la facilidad de uso, con flujos intuitivos y una
+                interfaz clara que optimiza la experiencia del conductor.
+              </p>
+
+              <h4 class="text-lg font-semibold mb-3 text-purple-400">
+                Proceso de Diseño
+              </h4>
+              <ul class="text-gray-300 space-y-2 mb-6">
+                <li>
+                  • Análisis de requerimientos y definición de funcionalidades
+                </li>
+                <li>• Arquitectura de la base de datos en Firebase</li>
+                <li>• Diseño de flujos de usuario y estructura de pantallas</li>
+                <li>
+                  • Desarrollo en Android Studio (Java) con integración de
+                  Firebase
+                </li>
+                <li>
+                  • Pruebas de usabilidad, corrección de errores e iteraciones
+                </li>
+              </ul>
+
+              <h4 class="text-lg font-semibold mb-3 text-pink-400">
+                Herramientas
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="bg-cyan-500/20 text-cyan-400 px-3 py-1 rounded-full text-sm"
+                  >Figma</span
+                >
+                <span
+                  class="bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full text-sm"
+                  >Android Studio</span
+                >
+                <span
+                  class="bg-pink-500/20 text-pink-400 px-3 py-1 rounded-full text-sm"
+                  >Firebase</span
+                >
+                <span
+                  class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm"
+                  >Github</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-4">
+            <a
+              href="#"
+              class="bg-gradient-to-r from-cyan-500 to-purple-500 px-6 py-3 rounded-full font-semibold hover:scale-105 transition-transform"
+            >
+              Ver Prototipo
+            </a>
+            <a
+              href="#"
+              class="border-2 border-cyan-400 px-6 py-3 rounded-full font-semibold hover:bg-cyan-400/10 transition-colors"
+            >
+              Ver en Figma
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="modal1_laboral"
+      class="modal fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4"
+    >
+      <div
+        class="bg-gradient-to-br from-gray-900 to-black rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto border border-white/20"
+      >
+        <div class="p-8">
+          <div class="flex justify-between items-start mb-6">
+            <h3
+              class="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent"
+            >
+              TUCHAMBA App
+            </h3>
+            <button
+              onclick="closeModal('modal1_laboral')"
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <div class="grid md:grid-cols-1 gap-8 mb-8">
+            <div>
+              <img
+                src="imgs/tuchamba.jpeg"
+                alt="TUCHAMBA App Mockup"
+                class="w-full rounded-xl"
+              />
+            </div>
+            <div>
+              <h4 class="text-xl font-semibold mb-4 text-cyan-400">
+                Descripción del Proyecto
+              </h4>
+              <p class="text-gray-300 mb-6">
+                Diseño de una aplicación web orientada al reclutamiento y
+                selección de personal, creada para optimizar la interacción
+                entre empresas, candidatos y consultores de talento. Mi
+                participación incluyó la definición de la arquitectura de
+                información, el diseño de flujos de usuario y la creación de un
+                sistema de diseño escalable, junto con un prototipo interactivo
+                que permite a las empresas comunicarse con su reclutador
+                asignado, gestionar vacantes y dar seguimiento a procesos de
+                contratación, mientras los candidatos pueden postular, agendar
+                entrevistas y recibir retroalimentación de manera organizada e
+                intuitiva.
+              </p>
+
+              <h4 class="text-lg font-semibold mb-3 text-purple-400">
+                Proceso de Diseño
+              </h4>
+              <ul class="text-gray-300 space-y-2 mb-6">
+                <li>
+                  • Investigación de usuarios y análisis de requerimientos
+                </li>
+                <li>
+                  • Definición de arquitectura de información y flujos de
+                  usuario
+                </li>
+                <li>• Diseño visual de pantallas y componentes</li>
+                <li>• Desarrollo de prototipo interactivo en Figma</li>
+              </ul>
+
+              <h4 class="text-lg font-semibold mb-3 text-pink-400">
+                Herramientas
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="bg-cyan-500/20 text-cyan-400 px-3 py-1 rounded-full text-sm"
+                  >Figma</span
+                >
+                <span
+                  class="bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full text-sm"
+                  >Figjam</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-4">
+            <a
+              href="#"
+              class="bg-gradient-to-r from-cyan-500 to-purple-500 px-6 py-3 rounded-full font-semibold hover:scale-105 transition-transform"
+            >
+              Ver Prototipo
+            </a>
+            <a
+              href="#"
+              class="border-2 border-cyan-400 px-6 py-3 rounded-full font-semibold hover:bg-cyan-400/10 transition-colors"
+            >
+              Ver en Figma
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="modal1_freelance"
+      class="modal fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4"
+    >
+      <div
+        class="bg-gradient-to-br from-gray-900 to-black rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto border border-white/20"
+      >
+        <div class="p-8">
+          <div class="flex justify-between items-start mb-6">
+            <h3
+              class="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent pb-1"
+            >
+              Forex
+            </h3>
+            <button
+              onclick="closeModal('modal1_freelance')"
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <div class="grid md:grid-cols-1 gap-8 mb-8">
+            <div>
+              <img
+              src="imgs/forex.jpeg"
+                alt="Forex Sitemap"
+                class="w-full rounded-xl"
+              />
+            </div>
+            <div>
+              <h4 class="text-xl font-semibold mb-4 text-cyan-400">
+                Descripción del Proyecto
+              </h4>
+              <p class="text-gray-300 mb-6">
+                En la versión en español del sitio web de Forex, realicé un
+                levantamiento completo del sitemap actual, identificando todas
+                las páginas principales y secundarias, incluyendo los módulos
+                del navbar y el footer. Como parte de este análisis, documenté
+                de manera detallada los title tags, meta descriptions y la
+                estructura de headings existentes (H1, H2, etc.) en cada
+                sección, con el fin de proporcionar una base clara para futuras
+                optimizaciones de UX y SEO. Este trabajo permite contar con una
+                radiografía precisa de la arquitectura de información y del
+                estado actual del SEO on-page, facilitando decisiones
+                estratégicas para mejoras en visibilidad, jerarquía de
+                contenidos y experiencia de usuario.
+              </p>
+
+              <h4 class="text-lg font-semibold mb-3 text-purple-400">
+                Proceso de Diseño
+              </h4>
+              <ul class="text-gray-300 space-y-2 mb-6">
+                <li>
+                  • Mapeo del sitemap actual de la versión en español,
+                  identificando todas las páginas y subpáginas.
+                </li>
+                <li>
+                  • Registro detallado de cada title tag, meta description y
+                  heading presentes en cada página.
+                </li>
+                <li>
+                  • Organización de la información por módulos (navbar, footer,
+                  páginas internas) para una revisión más eficiente.
+                </li>
+                <li>
+                  • Preparación de la documentación como insumo de análisis para
+                  equipos de marketing, SEO y diseño.
+                </li>
+              </ul>
+
+              <h4 class="text-lg font-semibold mb-3 text-pink-400">
+                Herramientas
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full text-sm"
+                  >Figjam</span
+                >
+                <span
+                  class="bg-cyan-500/20 text-cyan-400 px-3 py-1 rounded-full text-sm"
+                  >SEO Wallet</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-4">
+            <a
+              href="#"
+              class="bg-gradient-to-r from-cyan-500 to-purple-500 px-6 py-3 rounded-full font-semibold hover:scale-105 transition-transform"
+            >
+            Ver en Figma
+            </a>
+           
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- modal 2 -->
+    <div
+      id="modal2_laboral"
+      class="modal fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4"
+    >
+      <div
+        class="bg-gradient-to-br from-gray-900 to-black rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto border border-white/20"
+      >
+        <div class="p-8">
+          <div class="flex justify-between items-start mb-6">
+            <h3
+              class="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent pb-1"
+            >
+              RedilDigital
+            </h3>
+            <button
+              onclick="closeModal('modal2_laboral')"
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <div class="grid md:grid-cols-1 gap-8 mb-8">
+            <div>
+              <img
+                src="imgs/redildigital.jpeg"
+                alt="Rddil Digital Mockup"
+                class="w-full rounded-xl"
+              />
+            </div>
+            <div>
+              <h4 class="text-xl font-semibold mb-4 text-cyan-400">
+                Descripción del Proyecto
+              </h4>
+              <p class="text-gray-300 mb-6">
+                RedilDigital es una plataforma web de gestión para iglesias,
+                diseñada en Figma con un enfoque en experiencia de usuario,
+                arquitectura de información y consistencia visual. Mi
+                participación abarcó desde la definición de la arquitectura y
+                estructura de navegación, hasta el diseño de los flujos de
+                usuario y la creación de un sistema de diseño escalable,
+                asegurando coherencia en componentes, tipografías y patrones de
+                interacción. El prototipo interactivo permite visualizar de
+                manera clara la dinámica de cada módulo, garantizando una
+                navegación intuitiva y una experiencia adaptada a las
+                necesidades de administradores y miembros de la iglesia.
+              </p>
+
+              <h4 class="text-lg font-semibold mb-3 text-purple-400">
+                Proceso de Diseño
+              </h4>
+              <ul class="text-gray-300 space-y-2 mb-6">
+                <li>
+                  • Análisis de requerimientos y definición de objetivos de la
+                  plataforma
+                </li>
+                <li>
+                  • Diseño de la arquitectura de información y estructura de
+                  navegación
+                </li>
+                <li>
+                  • Creación de flujos de usuario y organización de módulos
+                  funcionales
+                </li>
+                <li>
+                  • Desarrollo de componentes reutilizables y sistema de diseño
+                  escalable
+                </li>
+                <li>
+                  • Elaboración de prototipo interactivo para validar la
+                  experiencia de uso
+                </li>
+              </ul>
+
+              <h4 class="text-lg font-semibold mb-3 text-pink-400">
+                Herramientas
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="bg-cyan-500/20 text-cyan-400 px-3 py-1 rounded-full text-sm"
+                  >Figma</span
+                >
+                <span
+                  class="bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full text-sm"
+                  >Figjam</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-4">
+            <a
+              href="https://www.figma.com/design/sp6WgJUJNB4DS4BdhOrsNY/Untitled?node-id=0-1&t=HqxNFtHNiEdfojh4-1"
+              class="bg-gradient-to-r from-cyan-500 to-purple-500 px-6 py-3 rounded-full font-semibold hover:scale-105 transition-transform"
+            >
+            Ver en Figma
+
+            </a>
+          
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div
+      id="modal2_freelance"
+      class="modal fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4"
+    >
+      <div
+        class="bg-gradient-to-br from-gray-900 to-black rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto border border-white/20"
+      >
+        <div class="p-8">
+          <div class="flex justify-between items-start mb-6">
+            <h3
+              class="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent pb-1"
+            >
+              CVRedi
+            </h3>
+            <button
+              onclick="closeModal('modal2_freelance')"
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <div class="grid md:grid-cols-1 gap-8 mb-8">
+            <div>
+              <img
+                src="imgs/cvredi.jpeg"
+                alt="CVRedi Sitemap"
+                class="w-full rounded-xl"
+              />
+            </div>
+            <div>
+              <h4 class="text-xl font-semibold mb-4 text-cyan-400">
+                Descripción del Proyecto
+              </h4>
+              <p class="text-gray-300 mb-6">
+                Para CVRedi, realicé una auditoría de diseño y experiencia de
+                usuario tanto en la versión web pública como dentro de la app
+                tras iniciar sesión, en los idiomas español e inglés. El trabajo
+                incluyó pruebas en diferentes dispositivos y tamaños de pantalla
+                para evaluar el comportamiento responsive y garantizar
+                consistencia visual y funcional en desktop, tablet y móvil.
+                Identifiqué puntos de mejora en los flujos, navegación y
+                jerarquía de contenidos, con el objetivo de optimizar la
+                claridad, eficiencia y satisfacción del usuario. Además, elaboré
+                cuatro sitemaps separados, cada uno correspondiente a un
+                apartado clave del producto, para documentar la arquitectura
+                actual y proponer una organización más intuitiva y escalable.
+              </p>
+
+              <h4 class="text-lg font-semibold mb-3 text-purple-400">
+                Proceso de Diseño
+              </h4>
+              <ul class="text-gray-300 space-y-2 mb-6">
+                <li>
+                  • Revisión de la versión pública web (español/inglés) y de la
+                  app post-login, evaluando navegación, consistencia visual,
+                  accesibilidad y comportamiento en distintos dispositivos.
+                </li>
+                <li>
+                  • Identificación de observaciones de diseño: jerarquía visual,
+                  coherencia de estilos, iconografía, puntos de fricción en
+                  flujos y navegación.
+                </li>
+                <li>
+                  • Creación de 4 sitemaps detallados (web pública y app
+                  interna), reflejando la estructura actual y oportunidades de
+                  reorganización para mejorar la experiencia.
+                </li>
+                <li>
+                  • Documentación de hallazgos para guiar futuras fases de
+                  rediseño y optimización de la interfaz.
+                </li>
+              </ul>
+
+              <h4 class="text-lg font-semibold mb-3 text-pink-400">
+                Herramientas
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full text-sm"
+                  >Figjam</span
+                >
+                <span
+                  class="bg-green-500/20 text-green-400 px-3 py-1 rounded-full text-sm"
+                  >Google Docs</span
+                >
+                <span
+                  class="bg-red-500/20 text-red-400 px-3 py-1 rounded-full text-sm"
+                  >Inspector</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-4">
+            <a
+              href="https://www.figma.com/board/q4AptXQ0IoCxBmylpXqOV0/Sitemap-CVREDI?t=gYlFEbkfebarXgZH-6"
+              class="bg-gradient-to-r from-cyan-500 to-purple-500 px-6 py-3 rounded-full font-semibold hover:scale-105 transition-transform"
+              target="_blank"
+            >
+            Ver en Figma
+            </a>          
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- modal 3 -->
+    <div
+      id="modal3_freelance"
+      class="modal fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4"
+    >
+      <div
+        class="bg-gradient-to-br from-gray-900 to-black rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto border border-white/20"
+      >
+        <div class="p-8">
+          <div class="flex justify-between items-start mb-6">
+            <h3
+              class="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent pb-1"
+            >
+              Practical Prompting
+            </h3>
+            <button
+              onclick="closeModal('modal3_freelance')"
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <div class="grid md:grid-cols-1 gap-8 mb-8">
+            <div>
+              <img
+                src="imgs/practical-prompting.jpeg"
+                alt="Practical Prompting Sitemap"
+                class="w-full rounded-xl"
+              />
+            </div>
+            <div>
+              <h4 class="text-xl font-semibold mb-4 text-cyan-400">
+                Descripción del Proyecto
+              </h4>
+              <p class="text-gray-300 mb-6">
+                Practical Prompting ofrece metodologías basadas en fases, con
+                distintos niveles de servicio: desde hacerlo uno mismo, hasta
+                acompañamiento completo con el CEO. He participado diseñando la
+                arquitectura de la oferta, clarificando los niveles de servicio,
+                redefiniendo los flujos de usuario para que los visitantes
+                comprendan mejor qué se les ofrece, y estructurando visualmente
+                cada fase para mejorar la conversión y la confianza. El objetivo
+                fue hacer evidente qué obtiene cada usuario en cada nivel,
+                reducir la confusión y simplificar la navegación hacia la compra
+                o contratación del servicio correcto.
+              </p>
+
+              <h4 class="text-lg font-semibold mb-3 text-purple-400">
+                Proceso de Diseño
+              </h4>
+              <ul class="text-gray-300 space-y-2 mb-6">
+                <li>
+                  • Investigación del servicio actual: análisis del sitio web,
+                  qué ofrece, cómo lo comunican
+                </li>
+                <li>
+                  • Estudio de competidores o sitios similares para ver cómo
+                  muestran sus niveles de servicio o membresías.
+                </li>
+                <li>
+                  • Diseño o rediseño del flujo de servicio, mapeo del recorrido
+                  del usuario desde que entra al sitio, ve los niveles y decide.
+                </li>
+                <li>
+                  • Creación del sitemap o estructura de la página de
+                  servicios/ofertas para que refleje claramente los tres
+                  niveles.
+                </li>
+              </ul>
+
+              <h4 class="text-lg font-semibold mb-3 text-pink-400">
+                Herramientas
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full text-sm"
+                  >Figjam</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-4">
+            <a
+            href="https://www.figma.com/board/lsxPUshIcelkY8XRFjrnLZ/Practical-Prompting-SiteMap?node-id=0-1&t=hUlJQze1y9S4hJAd-1"
+              class="bg-gradient-to-r from-cyan-500 to-purple-500 px-6 py-3 rounded-full font-semibold hover:scale-105 transition-transform"
+            >
+            Ver en Figma
+            </a>
+            
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- modal 4 -->
+    <div
+      id="modal4_freelance"
+      class="modal fixed inset-0 bg-black/80 backdrop-blur-sm z-50 hidden items-center justify-center p-4"
+    >
+      <div
+        class="bg-gradient-to-br from-gray-900 to-black rounded-2xl max-w-4xl w-full max-h-[90vh] overflow-y-auto border border-white/20"
+      >
+        <div class="p-8">
+          <div class="flex justify-between items-start mb-6">
+            <h3
+              class="text-3xl font-bold bg-gradient-to-r from-cyan-400 to-purple-400 bg-clip-text text-transparent pb-1"
+            >
+              Tracelogix
+            </h3>
+            <button
+              onclick="closeModal('modal4_freelance')"
+              class="text-gray-400 hover:text-white text-2xl"
+            >
+              <i class="fas fa-times"></i>
+            </button>
+          </div>
+
+          <div class="grid md:grid-cols-1 gap-8 mb-8">
+            <div>
+              <img
+                src="imgs/tracelogix.jpeg"
+                alt="Tracelogix Sitemap"
+                class="w-full rounded-xl"
+              />
+            </div>
+            <div>
+              <h4 class="text-xl font-semibold mb-4 text-cyan-400">
+                Descripción del Proyecto
+              </h4>
+              <p class="text-gray-300 mb-6">
+                Tracelogix es una aplicación web en la que participé como
+                freelance UX/UI designer, con el objetivo de optimizar la
+                arquitectura de información y la experiencia de navegación. Mi
+                trabajo incluyó la elaboración del sitemap actual, documentando
+                la estructura existente para identificar problemas de jerarquía
+                y flujos de usuario, así como la creación de un sitemap
+                propuesto con una nueva organización más intuitiva, escalable y
+                alineada con buenas prácticas de UX y accesibilidad. El
+                resultado es una arquitectura optimizada que mejora la claridad
+                de los contenidos, agiliza la navegación y sirve como base
+                sólida para las siguientes etapas de diseño y desarrollo.
+              </p>
+
+              <h4 class="text-lg font-semibold mb-3 text-purple-400">
+                Proceso de Diseño
+              </h4>
+              <ul class="text-gray-300 space-y-2 mb-6">
+                <li>
+                  • Análisis del sitemap actual y detección de problemas de
+                  navegación
+                </li>
+                <li>
+                  • Revisión de flujos de usuario y jerarquías de contenido
+                </li>
+                <li>
+                  • Creación del sitemap propuesto, aplicando buenas prácticas
+                  de UX/UI
+                </li>
+              </ul>
+
+              <h4 class="text-lg font-semibold mb-3 text-pink-400">
+                Herramientas
+              </h4>
+              <div class="flex flex-wrap gap-2">
+                <span
+                  class="bg-purple-500/20 text-purple-400 px-3 py-1 rounded-full text-sm"
+                  >Figjam</span
+                >
+              </div>
+            </div>
+          </div>
+
+          <div class="flex justify-center gap-4">
+            <a
+              href="https://www.figma.com/board/PWmTpGKeqbaCcbuRZjnjok/Tracelogix-Site-Map?t=gYlFEbkfebarXgZH-1"
+              class="bg-gradient-to-r from-cyan-500 to-purple-500 px-6 py-3 rounded-full font-semibold hover:scale-105 transition-transform"
+            >
+              Ver en Figma
+            </a>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Similar modals for modal2 and modal3... -->
+
+    <script>
+      // Mobile menu toggle
+      const menuBtn = document.getElementById("menuBtn");
+      const mobileMenu = document.getElementById("mobileMenu");
+
+      menuBtn.addEventListener("click", () => {
+        mobileMenu.classList.toggle("hidden");
+      });
+
+      function closeMobileMenu() {
+        mobileMenu.classList.add("hidden");
+      }
+
+      // Project tabs
+      function showProjects(type) {
+        // Hide all project containers
+        document.getElementById("personalProjects").classList.add("hidden");
+        document.getElementById("laboralProjects").classList.add("hidden");
+        document.getElementById("freelanceProjects").classList.add("hidden");
+
+        // Show selected container
+        document.getElementById(type + "Projects").classList.remove("hidden");
+
+        // Update tab styles
+        document.getElementById("personalTab").className =
+          "px-6 py-3 rounded-full transition-all text-gray-400 hover:text-white";
+        document.getElementById("laboralTab").className =
+          "px-6 py-3 rounded-full transition-all text-gray-400 hover:text-white";
+        document.getElementById("freelanceTab").className =
+          "px-6 py-3 rounded-full transition-all text-gray-400 hover:text-white";
+
+        document.getElementById(type + "Tab").className =
+          "px-6 py-3 rounded-full transition-all bg-gradient-to-r from-cyan-500 to-purple-500 text-white";
+      }
+
+      // Modal functions
+      function openModal(modalId) {
+        document.getElementById(modalId).classList.remove("hidden");
+        document.getElementById(modalId).classList.add("flex");
+        document.body.style.overflow = "hidden";
+      }
+
+      function closeModal(modalId) {
+        document.getElementById(modalId).classList.add("hidden");
+        document.getElementById(modalId).classList.remove("flex");
+        document.body.style.overflow = "auto";
+      }
+
+      // Smooth scrolling for navigation links
+      document.querySelectorAll('a[href^="#"]').forEach((anchor) => {
+        anchor.addEventListener("click", function (e) {
+          e.preventDefault();
+          const target = document.querySelector(this.getAttribute("href"));
+          if (target) {
+            target.scrollIntoView({
+              behavior: "smooth",
+              block: "start",
+            });
+          }
+        });
+      });
+
+      // Close modal when clicking outside
+      document.querySelectorAll(".modal").forEach((modal) => {
+        modal.addEventListener("click", function (e) {
+          if (e.target === this) {
+            closeModal(this.id);
+          }
+        });
+      });
+
+      // Animate elements on scroll
+      const observerOptions = {
+        threshold: 0.1,
+        rootMargin: "0px 0px -50px 0px",
+      };
+
+      const observer = new IntersectionObserver((entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.style.opacity = "1";
+            entry.target.style.transform = "translateY(0)";
+          }
+        });
+      }, observerOptions);
+
+      document.querySelectorAll(".project-card").forEach((card) => {
+        card.style.opacity = "0";
+        card.style.transform = "translateY(20px)";
+        card.style.transition = "opacity 0.6s ease, transform 0.6s ease";
+        observer.observe(card);
+      });
+    </script>
+  </body>
+</html>
